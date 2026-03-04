@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:test_login/datasource/login.dart';
 import 'package:test_login/view/homepage.dart';
+import 'package:test_login/view/product/view_list_product.dart';
 
 void main() {
   runApp(const MyApp());
@@ -19,8 +20,8 @@ class MyApp extends StatelessWidget {
       ),
       home: const MyHomePage(),
       routes: {
-        '/homepage':
-            (context) => const NewHomePage(), // We will create this widget next
+        '/homepage': (context) => const NewHomePage(),
+        '/listProduct': (context) => const ListProductPage(),
       },
     );
   }
@@ -116,10 +117,7 @@ class _MyHomePageState extends State<MyHomePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        title: Text('LOGIN PAGE'),
-      ),
+      appBar: AppBar(backgroundColor: Colors.white, title: Text('LOGIN PAGE')),
       body: Container(
         padding: const EdgeInsets.all(16.0),
         child: Column(

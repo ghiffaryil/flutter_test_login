@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 // import 'package:test_login/model/login_req_model.dart'; // You don't actually need this here unless you are passing the model as a parameter
-import 'package:test_login/model/login_res_model.dart';
+import 'package:test_login/model/auth/login_res_model.dart';
 
 // FIX: Changed Future<LoginReqModel, LoginResModel> to Future<LoginResModel>
 Future<LoginResModel> fetchLogin(String username, String password) async {

@@ -22,9 +22,18 @@ class _NewHomePageState extends State<NewHomePage> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const Center(child: Text('NewHomePage')),
+            const Center(
+              child: Text('Home Page', style: TextStyle(fontSize: 40)),
+            ),
             const SizedBox(height: 20),
-            const Text('Welcome to the NewHomePage!'),
+
+            const SizedBox(height: 20),
+
+            ElevatedButton(
+              onPressed: () => Navigator.pushNamed(context, '/listProduct'),
+              child: const Text('List Product'),
+            ),
+
             const SizedBox(height: 20),
 
             ElevatedButton(
